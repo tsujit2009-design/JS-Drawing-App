@@ -22,11 +22,46 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+```html
+<html>
+    <body>
 
+        <canvas id="my canvas" width="300" height="300"
+                style="border:1px solid black;">
+    </canvas>
 
+    <script>
+        let canvas=document.getElementById("my canvas");
+        let ctx=canvas.getContext("2d");
+
+        ctx.beginPath();
+        ctx.arc(150,150,100,0,2*Math.PI);
+        ctx.fillStyle="yellow";
+        ctx.fill();
+        ctx.stroke();
+        
+        ctx.beginPath();
+        ctx.arc(115,120,10,0,2*Math.PI);
+        ctx.fillStyle="black";
+        ctx.fill();
+        
+         ctx.beginPath();
+        ctx.arc(185,120,10,0,2*Math.PI);
+        ctx.fillStyle="black";
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(150,150,50,0,Math.PI);
+        ctx.strokeStyle="black";
+        ctx.lineWidth=5;
+        ctx.stroke();
+        </script>
+    </body>
+</html>
+```
 
 ## OUTPUT
-
+![alt text](image.png)
 
 
 ## RESULT
